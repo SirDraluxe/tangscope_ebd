@@ -1,0 +1,48 @@
+TangScope 0.2 · Linux x64, Qt offscreen 1280×800.
+
+test_counter_integrity (__main__.Tests.test_counter_integrity) ... ok
+test_decoders (__main__.Tests.test_decoders) ... ok
+test_files (__main__.Tests.test_files) ... ok
+test_uart_status_trigger (__main__.Tests.test_uart_status_trigger) ... ok
+test_walking_one_and_timeout (__main__.Tests.test_walking_one_and_timeout) ... ok
+test_wire (__main__.Tests.test_wire) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.207s
+
+OK
+This plugin does not support propagateSizeHints()
+parse        p50=0.04 ms, p95=0.13 ms, max=0.23 ms
+display      p50=12.49 ms, p95=18.96 ms, max=42.73 ms
+zoom         p50=8.74 ms, p95=15.17 ms, max=18.73 ms
+pan          p50=8.16 ms, p95=14.15 ms, max=16.85 ms
+demo cycle   p50=19.31 ms, p95=29.94 ms, max=46.35 ms
+100 GUI captures, 5.32 s, peak sampled RSS 130.9 MB
+5/5 capture qua pySerial + PTY · 460800 baud, 8N1 mô phỏng: [0.716, 0.717, 0.718, 0.717, 0.718] s
+
+test_channel_buttons (__main__.Interactions.test_channel_buttons) ... This plugin does not support propagateSizeHints()
+ok
+test_decoder_export (__main__.Interactions.test_decoder_export) ... This plugin does not support propagateSizeHints()
+ok
+test_format_picker (__main__.Interactions.test_format_picker) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_marker_measure_restore (__main__.Interactions.test_marker_measure_restore) ... This plugin does not support propagateSizeHints()
+ok
+test_plot_menu (__main__.Interactions.test_plot_menu) ... This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support grabbing the keyboard
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support grabbing the keyboard
+ok
+test_time_and_scroll (__main__.Interactions.test_time_and_scroll) ... This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.005s
+
+OK
+
+Tệp .laproj do 0.1 tạo đã mở qua giao diện 0.2: tên/vị trí mốc, kênh và con trỏ đúng.
+Chưa nghiệm thu trên Windows với bo thật hoặc kiểm thử liên tục 60 phút.
